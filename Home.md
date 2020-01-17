@@ -3,12 +3,12 @@
 [![Build Status][travis-image]][travis]
 [![Release][release-image]][releases]
 [![License][license-image]][license]
-[![Join the chat at https://gitter.im/snowplow/snowplow][gitter-image]][gitter]
+
 
 <img src="https://d3i6fms1cm1j0i.cloudfront.net/github-wiki/images/snowplow-new-logo-large.png"
  alt="Snowplow logo" title="Snowplow" align="right" />
 
-Snowplow is an enterprise-strength marketing and product analytics platform. It does three things:
+MyBodyPartner is a musculation meeting app product wich helps you to find the idea partner for a musculation session. It does three things:
 
 1. Identifies your users, and tracks the way they engage with your website or application
 2. Stores your users' behavioural data in a scalable "event data warehouse" you control: in Amazon S3 and (optionally) Amazon Redshift or Postgres
