@@ -1,4 +1,4 @@
-# Snowplow
+# MyBodyPartner
 
 [![Build Status][travis-image]][travis]
 [![Release][release-image]][releases]
