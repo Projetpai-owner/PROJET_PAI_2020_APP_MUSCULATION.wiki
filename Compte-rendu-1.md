@@ -1,6 +1,6 @@
 # Compte rendu du 17/01/2020
-## Validation de l’idée du projet
 [Lien du CR dans le google drive](https://www.google.fr/)
+## Validation de l’idée du projet
 
 Une application de mise en relation de pratiquant/es de musculation selon les jours d’entraînements, la salle de sport fréquentée, et le type d’exercice. Cette application se verrait sous la forme d’un réseau social très basique, permettant la connexion.
 
