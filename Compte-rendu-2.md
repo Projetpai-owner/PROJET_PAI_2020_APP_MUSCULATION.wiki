@@ -9,10 +9,10 @@
 
 ## Ce qui a été fait
 
-** Cahier des charges : **
+#### Cahier des charges : 
 * Définition du plan.
 * Début de l'écriture du cahier des charges.
-** Charte graphique : **
+#### Charte graphique : 
 * Choix des couleurs de la charte graphique (Rouge/Noir).
 * Début de la création de la charte graphique pour les documents.
 
