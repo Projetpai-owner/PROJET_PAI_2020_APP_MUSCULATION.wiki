@@ -2,7 +2,7 @@
 
 ## Cahier des charges
 
-Le cahier des charges au format PDF se trouve [ici](https://drive.google.com/file/d/1dul17hnfGiJSaaEQb_FluqhtdNSkB0yj/view?usp=sharing)
+Le cahier des charges au format PDF se trouve [ici](https://drive.google.com/file/d/1dul17hnfGiJSaaEQb_FluqhtdNSkB0yj/view?usp=sharing).
 
 Quelques documents utiles à la lecture du cahier des charges : 
 
