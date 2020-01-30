@@ -6,7 +6,10 @@ MyBodyPartner est une application permettant la mise en relation de personne che
 Vous trouverez dans ce Wiki toutes les informations concernant le projet. La partie 'Index' ci dessous répertorie toutes les pages du wiki.
 
 ## Index
- [[Outils Collaboratifs]] 
+* [[Documentation Fonctionnelle]]  
 
- [[Comptes Rendu]]
+* [[Comptes Rendu]]
 
+* [[Outils Collaboratifs]] 
+
+ 
