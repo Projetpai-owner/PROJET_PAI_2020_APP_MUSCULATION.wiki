@@ -1,5 +1,5 @@
 # Compte rendu du 24/01/2020
-[Lien du CR dans le google drive](https://www.google.fr/)
+
 ## Ordre du jour 
 
 * Faire le plan pour le cahier des charges.
