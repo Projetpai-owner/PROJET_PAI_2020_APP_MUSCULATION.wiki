@@ -18,7 +18,7 @@ L'analyse fonctionnelle au format PDF se trouve [ici].
 
 Plusieurs documents utiles liés à l'analyse fonctionnelle : 
 
-* [La story map]
-* [Le diagramme de Gantt]
+* [La story map](https://drive.google.com/open?id=1_Ehyw3KtS1W8zDwa0nZ2Uo3VaDMo3hNs)
+* [Le diagramme de Gantt et les Jalons](https://docs.google.com/spreadsheets/d/1q8aZnSh1k2w6Grsf5e5f5Brq-uX-LyjdDFsDVeCEt8k)
 
 Ces documents sont présents dans l'analyse fonctionnelle mais ils peuvent être plus pratiques à lire directement dans le Google Drive.
