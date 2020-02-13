@@ -11,3 +11,14 @@ Quelques documents utiles à la lecture du cahier des charges :
 * [Le tableau de l'analyse de la concurrence](https://drive.google.com/open?id=1jgttLep5YZf_IITfiRtiNxJ1egdITkqU7JUpkES03Ok)
 
 Ces documents sont présents dans le cahier des charges mais ils peuvent être plus pratiques à lire directement dans le Google Drive.
+
+## Analyse fonctionnelle
+
+L'analyse fonctionnelle au format PDF se trouve [ici].
+
+Plusieurs documents utiles liés à l'analyse fonctionnelle : 
+
+* [La story map]
+* [Le diagramme de Gantt]
+
+Ces documents sont présents dans l'analyse fonctionnelle mais ils peuvent être plus pratiques à lire directement dans le Google Drive.
