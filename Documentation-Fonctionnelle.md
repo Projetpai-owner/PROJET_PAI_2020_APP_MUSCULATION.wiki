@@ -22,3 +22,9 @@ Plusieurs documents utiles liés à l'analyse fonctionnelle :
 * [Le diagramme de Gantt et les Jalons](https://docs.google.com/spreadsheets/d/1q8aZnSh1k2w6Grsf5e5f5Brq-uX-LyjdDFsDVeCEt8k)
 
 Ces documents sont présents dans l'analyse fonctionnelle mais ils peuvent être plus pratiques à lire directement dans le Google Drive.
+
+## Cahier des tests
+
+Le cahier des test au format PDF se trouve [ici](https://github.com/Projetpai-owner/PROJET_PAI_2020_APP_MUSCULATION/wiki/_new?wiki%5Bname%5D=_Footer).
+
+Les modifications et l'implémentation des test sera faites directement dans le document tableur.
