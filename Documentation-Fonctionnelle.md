@@ -25,6 +25,7 @@ Ces documents sont présents dans l'analyse fonctionnelle mais ils peuvent être
 
 ## Cahier des tests
 
-Le cahier des test au format PDF se trouve [ici](https://github.com/Projetpai-owner/PROJET_PAI_2020_APP_MUSCULATION/wiki/_new?wiki%5Bname%5D=_Footer).
+Le cahier des test au format PDF se trouve [ici](https://drive.google.com/open?id=1QgsKWl1gElPDN4ADVyztOdzAz_lvgpIc).
 
 Les modifications et l'implémentation des test sera faites directement dans le document tableur.
+Pour accéder au document tableur : [cliquez-ici](https://drive.google.com/open?id=1nR0qxPgYuGa5gmIchRUh8p-TWZqWbh_UfLY-DcFUrEI).
