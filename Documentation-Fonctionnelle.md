@@ -37,7 +37,7 @@ Le Système d'Information au format PDF est disponible [ici](https://drive.googl
 Plusieurs documents présents dans le SI pour une meilleure lisibilité : 
 
 * [Modèle de flux conceptuel](https://drive.google.com/file/d/1tCyPZAJmd-3UDR8Z7RgPoA4MJkEKyHOc/view?usp=sharing)
-* Processus métiers fonctionnels
+* Processus métiers fonctionnels :
      * [BPMN Use-Case 1](https://drive.google.com/file/d/1QRyZ1KFBdxN1qj76fZTxhJJbRzjC2GPp/view?usp=sharing)
      * [BPMN Use-Case 2](https://drive.google.com/file/d/1DCMjlSdhh_-RzuhT13OVfVILOBD3pHiz/view?usp=sharing)
      * [BPMN Use-Case 3 part. 1](https://drive.google.com/file/d/1D4K7IOEvJUE47QuQq-wnv_wxunfPag1M/view?usp=sharing)
@@ -46,7 +46,7 @@ Plusieurs documents présents dans le SI pour une meilleure lisibilité :
      * [BPMN Use-Case 3 part. 4](https://drive.google.com/file/d/18azRFN-FmutkAFMwiDnJS7J0luBl4LEF/view?usp=sharing)
      * [BPMN Use-Case 4](https://drive.google.com/file/d/1eMO_HgGdxTqVAVvM6nflWdaeVOz0lMSv/view?usp=sharing)
      * [BPMN Use-Case 5](https://drive.google.com/file/d/1O7N6JkMh2kvmFHlCd_8gZ_jeMKs9e40T/view?usp=sharing)
-* Cycle de vie des objets
+* Cycle de vie des objets :
      * [CVO Annonce](https://drive.google.com/file/d/1ZEJmy4EjLoSpGkUGv4qzGUdVgRtwLbAB/view?usp=sharing)
      * [CVO Message](https://drive.google.com/file/d/1n8NQzj8BZ71SIULYP7Ls17iRvHQv6vu1/view?usp=sharing)
      * [CVO Compte](https://drive.google.com/file/d/1SSVEV2i9weLgWKxg68e8bddMvV7mxU5t/view?usp=sharing)
