@@ -8,6 +8,8 @@ Vous trouverez dans ce Wiki toutes les informations concernant le projet. La par
 ## Index
 * [[Documentation Fonctionnelle]]  
 
+* [[Documentation Technique]]
+
 * [[Comptes Rendu]]
 
 * [[Outils Collaboratifs]] 
