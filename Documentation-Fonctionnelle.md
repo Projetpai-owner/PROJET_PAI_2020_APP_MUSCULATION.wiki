@@ -30,6 +30,10 @@ Le cahier des test au format PDF se trouve [ici](https://drive.google.com/open?i
 Les modifications et l'implémentation des test sera faites directement dans le document tableur.
 Pour accéder au document tableur : [cliquez-ici](https://drive.google.com/open?id=1nR0qxPgYuGa5gmIchRUh8p-TWZqWbh_UfLY-DcFUrEI).
 
+## Maquettes
+
+Le document contenant les maquettes au format PDF se trouve [ici](https://drive.google.com/file/d/1mou--_QSCUTAEFZKShsGd_ujLvx1mfQj/view?usp=sharing).
+
 ## Système d'Information
 
 Le Système d'Information au format PDF est disponible [ici](https://drive.google.com/file/d/1eCEHsPrSoviSiyJOIc45xMkJBbTlwKsh/view?usp=sharing).
