@@ -12,4 +12,4 @@
 
 ### [[Semaine 06|Compte rendu 6]]
 
-### [[Semaine 07|Compte rendu 7]]
+### [Semaine 07](https://drive.google.com/open?id=10B9YbJMll-Wj9-3qanGl1SodYLrNYrEaarHeq3G3ChQ)
