@@ -10,7 +10,7 @@ Vous trouverez dans ce Wiki toutes les informations concernant le projet. La par
 
 * [[Documentation Technique]]
 
-* [[Rapports d'avancement]]
+* [[Livraisons et Rapports d'avancement]]
 
 * [[Comptes Rendu]]
 
