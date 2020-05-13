@@ -8,5 +8,5 @@ Pour accéder au rapport : [cliquez-ici](https://drive.google.com/open?id=1LObMF
 
 ## Livraison 2 : Première partie des développements
 La livraison numéro deux a lieu le 13/05/2020.  
-Suite à cette livraison une première version fonctionnelle du projet est disponible au tag : #numéroDuTag  
+Suite à cette livraison une première version fonctionnelle du projet est disponible au tag : [livrable2] (https://github.com/Projetpai-owner/PROJET_PAI_2020_APP_MUSCULATION/tags)  
 Pour accéder à la présentation des fonctionnalités implémentés et du futur du projet : [cliquez-ici](https://drive.google.com/open?id=1BvqBh37FXTTQJ7wsf6Zk_uYWq9wPp8fAZYufXQMai2s)
