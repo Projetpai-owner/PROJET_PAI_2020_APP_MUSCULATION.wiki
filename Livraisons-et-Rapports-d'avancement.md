@@ -12,4 +12,4 @@ Suite à cette livraison une première version fonctionnelle du projet est dispo
 Pour accéder à la présentation des fonctionnalités implémentés et du futur du projet : [cliquez-ici](https://drive.google.com/open?id=1BvqBh37FXTTQJ7wsf6Zk_uYWq9wPp8fAZYufXQMai2s)
 
 La deuxième livraison a aussi donnée lieu à l'écriture de la suite du rapport d'avancement.
-Vous pouvez accéder à la deuxième version du rapport d'avancement en cliquant [ici](METTRE LE LIEN LA REMY)
+Vous pouvez accéder à la deuxième version du rapport d'avancement en cliquant [ici](https://drive.google.com/file/d/1Z0RKbKft6HeCB05loGAov-L-7fr0G3tU/view?usp=sharing)
