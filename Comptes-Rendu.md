@@ -21,3 +21,7 @@
 ### [Semaine 10](https://drive.google.com/open?id=1nPZi8b5cnZ_aBWaOp2JCzWVXUmapwBTi7lUyeGej-9E)
 
 ### [Semaine 11](https://drive.google.com/open?id=1Tq7iqGBhach4qTehLzoTTwgvQI6-nJdseGGu1KrK2IA)
+
+### [Semaine 16](https://docs.google.com/document/d/1EEUrR3tu9un_sFd-r_jKzFJkHZjSBJhrTAhc7V36LSk/edit?usp=sharing)
+
+### [Semaine 17](https://docs.google.com/document/d/1EEUrR3tu9un_sFd-r_jKzFJkHZjSBJhrTAhc7V36LSk/edit?usp=sharing)
