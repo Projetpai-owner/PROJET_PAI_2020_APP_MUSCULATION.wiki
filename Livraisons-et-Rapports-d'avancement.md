@@ -15,5 +15,7 @@ La deuxième livraison a aussi donnée lieu à l'écriture de la suite du rappor
 Vous pouvez accéder à la deuxième version du rapport d'avancement en cliquant [ici](https://drive.google.com/file/d/1Z0RKbKft6HeCB05loGAov-L-7fr0G3tU/view?usp=sharing)
 
 ## Livraison 3 : Deuxième partie des développements
+La livraison numéro trois a eu lieu le 18/06/2020.
+Suite à cette livraison la deuxième version du projet est disponible sur le tag : [livrable3](lien)
 La troisième livraison a donné lieu au préalable à l'écriture du dernier rapport d'avancement, permettant d'indiquer les fonctionnalités que nous nous engageons à livrer pour le livrable final entre autres.
 Vous pouvez accéder à la troisème version du rapport d'avancement en cliquant [ici](https://drive.google.com/file/d/1bfwmTg7JortsoLzz81RMJwl5UcdlDwzc/view?usp=sharing)
