@@ -2,4 +2,4 @@
 
 ## Architecture technique
 
-Vous pouvez retrouver l'architecture technique au format PDF [ici](https://drive.google.com/open?id=1IGomHQARrQO8fSCYUTqhJaqhQ9et-WGX).
+Vous pouvez retrouver l'architecture technique au format PDF [ici](https://drive.google.com/file/d/1dIFIMS6_UumRYwhgDvyCxef8xs6w68sJ/view?usp=sharing).
