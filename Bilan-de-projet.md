@@ -1,1 +1,1 @@
-Le document contenant notre bilan du projet MyBodyPartner est disponible [ici](https://drive.google.com/file/d/1Sc1ORrN2E0890ZyJ-g6NyctdN0hcPv2N/view?usp=sharing)
+Le document contenant notre bilan du projet MyBodyPartner est disponible [ici](https://drive.google.com/file/d/1Sc1ORrN2E0890ZyJ-g6NyctdN0hcPv2N/view?usp=sharing).
